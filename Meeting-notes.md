@@ -1,0 +1,5 @@
+### 22 May 2024: Valentina Vitali
+I (Lizzie) met today with Valentina Vitali of WSL/ETH and she gave me lots of great info. She also said she will work to get us some test images of cores mounted together for us to try for stitching (apparently they do not keep these images so they need to do it especially to share). Other things I learned that seem relevant to share:
+1. Once they have the images they use Coorecorder (https://www.cybis.se/forfun/dendro/helpcoorecorder7/) to get the ring chronology which the lab can definitely buy and check out if needed. Two important points on Coorecorder: (a) She wishes it did multiple paths, not juts one (on the image) and (b) You need to know your chronology (missing rings etc.) before you trust it. So you should start with doing some of the work by eye/manually etc. (she called this a master chronology).
+2. Their images always have a paper tiny bit of paper metric ruler in the FIRST image (they found if you run a ruler across images the stitching fails). We critically need this to be able to use and publish the data! 
+3. They also often put paper AROUND their wooden mounts, otherwise the images are blurry. 
